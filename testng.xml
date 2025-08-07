@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Test Suite">
+     <test verbose="2" preserve-order="true" name="C:/Users/42sap/mavenproject1.0/src/test/java/maven/test1.java">
+        <groups>
+            <run>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="maven.test1">
+                <methods>
+                    <include name="open"/>
+                    <include name="login"/>
+                    <include name="click"/>
+                    <include name="quit"/>
+                </methods>
+            </class>
+        </classes>
+
+        <classes>
+            <class name="maven.dataprovider">
+                <methods>
+                    <include name="setup"/>
+                    <include name="login"/>
+                    <include name="click"/>
+                    <include name="quit"/>
+                </methods>
+            </class>
+        </classes>
+
+    </test>
+
+</suite>
